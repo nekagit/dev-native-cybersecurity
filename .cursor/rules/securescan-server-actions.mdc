@@ -1,0 +1,19 @@
+---
+description: SecureScan Server Actions — auth, validation, audit logging
+globs: apps/securescan/actions/**
+alwaysApply: false
+---
+
+# Server Actions
+
+Every Server Action must:
+
+1. Re-authenticate via `auth()`
+2. Verify org membership for the resource
+3. Validate input with Zod (`safeParse`)
+4. Write to `AuditLog`
+5. Return typed `{ success, data }` or `{ error, details }` — never throw raw errors to client
+
+Use `revalidatePath` / `revalidateTag` after mutations.
+
+Prefer Server Actions over API routes for mutations.

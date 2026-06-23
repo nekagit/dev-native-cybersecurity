@@ -1,0 +1,22 @@
+---
+description: SecureScan component architecture — ui, primitives, blocks, layouts, forms
+globs: apps/securescan/components/**
+alwaysApply: false
+---
+
+# SecureScan Components
+
+## Hierarchy
+
+- `ui/` — raw shadcn (styling only)
+- `primitives/` — AppButton, AppCard with defaults
+- `blocks/` — ScanCard, VulnTable, PricingTier
+- `layouts/` — DashboardShell, MarketingShell, AuthShell
+- `forms/` — React Hook Form + Zod; use Controller for shadcn inputs
+
+## Rules
+
+- Compose blocks from primitives, not directly from ui where product defaults matter
+- No variants until third repetition — prefer composition
+- Never override Radix focus/ARIA
+- Skeleton loaders over spinners; empty states with CTA

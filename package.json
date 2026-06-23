@@ -1,0 +1,19 @@
+{
+  "name": "cybersecurity",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "learn": "npm run start -w @cybersec/learn",
+    "learn:build": "npm run build -w @cybersec/learn",
+    "securescan": "npm run dev -w @cybersec/securescan",
+    "securescan:build": "npm run build -w @cybersec/securescan",
+    "securescan:test": "npm run test -w @cybersec/securescan",
+    "securescan:test:e2e": "npm run test:e2e -w @cybersec/securescan",
+    "generate:chapters": "node scripts/generate-chapters.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

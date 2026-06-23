@@ -1,0 +1,43 @@
+---
+description: SecureScan monorepo core stack, TDD workflow, and forbidden patterns
+alwaysApply: true
+---
+
+# SecureScan Core Rules
+
+## Stack
+
+- Next.js 15 App Router — Server Components by default; `"use client"` only for interactivity
+- TypeScript strict — no `any`
+- Prisma + SQLite — singleton client in `apps/securescan/lib/prisma.ts`
+- NextAuth.js v5 — all mutations re-authenticate
+- Zod schemas in `lib/schemas/` — shared client/server
+- shadcn/ui in `components/ui/` — never add business logic there
+
+## TDD Workflow
+
+1. Read Docusaurus chapter in `apps/learn/docs/securescan/`
+2. Write failing test (Vitest or Playwright)
+3. Implement minimum code to pass
+4. Run checkpoint commands from chapter
+
+## Forbidden
+
+- No `any` types
+- No business logic in `components/ui/`
+- No unauthenticated database queries
+- No client-side secrets
+- No raw SQL without parameterization
+- No arbitrary Tailwind values (`w-[123px]`)
+- No destructive scanner probes in MVP
+
+## Multi-tenancy
+
+All data queries MUST filter by `orgId` via `OrganizationMember` membership.
+
+## Priority Order
+
+1. Type safety (Zod + strict TS)
+2. Security (auth, tenant isolation, input validation)
+3. UX (loading, errors, toasts)
+4. Performance (cache, lazy load)

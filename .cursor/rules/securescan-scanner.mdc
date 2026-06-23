@@ -1,0 +1,26 @@
+---
+description: SecureScan scanner engine — read-only probes, timeouts, ownership verification
+globs: apps/securescan/lib/scanner/**
+alwaysApply: false
+---
+
+# Scanner Engine
+
+## MVP Scope (read-only)
+
+- Security headers validation
+- SSL/TLS check
+- Basic OWASP indicators (non-destructive)
+- Technology fingerprinting
+
+## Rules
+
+- Max scan duration: 5 minutes
+- Verify target ownership (DNS or meta tag) before scanning
+- No destructive tests (no SQLi payloads, no data modification)
+- Isolate probe logic in `lib/scanner/probes/`
+- Queue via in-memory worker in `lib/scanner/queue.ts` (MVP)
+
+## Severity Mapping
+
+Use CVSS-style labels: critical, high, medium, low, info
