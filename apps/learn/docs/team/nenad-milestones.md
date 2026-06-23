@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`Nenad.md#income-milestones`](../../../../cybersec-startup/Nenad.md)
+Canonical source: `cybersec-startup/Nenad.md` (repo root)
 
 ## Concept
 

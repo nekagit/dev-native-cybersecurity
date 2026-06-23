@@ -15,7 +15,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`SERVICES_CATALOG.md#4.5 OWASP Top 10 Remediation Sprint`](../../../../cybersec-startup/SERVICES_CATALOG.md)
+Canonical source: `cybersec-startup/SERVICES_CATALOG.md` (repo root)
 
 ## Concept
 

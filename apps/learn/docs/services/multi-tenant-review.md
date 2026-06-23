@@ -15,7 +15,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`SERVICES_CATALOG.md#3.1 SaaS Multi-Tenant Security Review`](../../../../cybersec-startup/SERVICES_CATALOG.md)
+Canonical source: `cybersec-startup/SERVICES_CATALOG.md` (repo root)
 
 ## Concept
 

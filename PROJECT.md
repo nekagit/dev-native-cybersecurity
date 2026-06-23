@@ -68,7 +68,7 @@ A two-person, developer-native cybersecurity consultancy based in Dortmund, Germ
 ```bash
 npm install              # Install all workspaces
 npm run learn            # Start Docusaurus at http://localhost:3000
-npm run securescan       # Start Next.js at http://localhost:3001
+npm run securescan       # Start Next.js at http://localhost:3003
 npm run securescan:test  # Run Vitest
 ```
 

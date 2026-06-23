@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`Ugur.md`](../../../../cybersec-startup/Ugur.md)
+Canonical source: `cybersec-startup/Ugur.md` (repo root)
 
 ## Concept
 

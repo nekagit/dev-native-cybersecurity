@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`SERVICES_CATALOG.md#quick-reference`](../../../../cybersec-startup/SERVICES_CATALOG.md)
+Canonical source: `cybersec-startup/SERVICES_CATALOG.md` (repo root)
 
 ## Concept
 

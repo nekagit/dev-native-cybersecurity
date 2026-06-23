@@ -7,8 +7,8 @@ test("landing page loads", async ({ page }) => {
 
 test("pricing page shows tiers", async ({ page }) => {
   await page.goto("/pricing");
-  await expect(page.getByText("Free")).toBeVisible();
-  await expect(page.getByText("Pro")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Free" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Pro" })).toBeVisible();
 });
 
 test("register page loads", async ({ page }) => {

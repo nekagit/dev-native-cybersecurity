@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`PRODUCTS_CATALOG.md#startup-ebook`](../../../../cybersec-startup/PRODUCTS_CATALOG.md)
+Canonical source: `cybersec-startup/PRODUCTS_CATALOG.md` (repo root)
 
 ## Concept
 

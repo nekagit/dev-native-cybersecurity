@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`GTM_STRATEGY.md#Metrics to Track`](../../../../cybersec-startup/GTM_STRATEGY.md)
+Canonical source: `cybersec-startup/GTM_STRATEGY.md` (repo root)
 
 ## Concept
 

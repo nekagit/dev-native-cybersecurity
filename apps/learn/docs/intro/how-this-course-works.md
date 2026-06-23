@@ -15,7 +15,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`PROJECT.md#learning-workflow`](../../../../cybersec-startup/PROJECT.md)
+Canonical source: `cybersec-startup/PROJECT.md` (repo root)
 
 ## Concept
 

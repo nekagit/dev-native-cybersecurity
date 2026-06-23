@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`GTM_STRATEGY.md#Outreach Volume`](../../../../cybersec-startup/GTM_STRATEGY.md)
+Canonical source: `cybersec-startup/GTM_STRATEGY.md` (repo root)
 
 ## Concept
 

@@ -15,7 +15,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`apps/securescan/`](../../../../cybersec-startup/apps/securescan/)
+Canonical source: `cybersec-startup/apps/securescan/` (repo root)
 
 ## Concept
 

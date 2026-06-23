@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`BUSINESS_PLAN.md#go-to-market-channels`](../../../../cybersec-startup/BUSINESS_PLAN.md)
+Canonical source: `cybersec-startup/BUSINESS_PLAN.md` (repo root)
 
 ## Concept
 

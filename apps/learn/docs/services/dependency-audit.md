@@ -15,7 +15,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`SERVICES_CATALOG.md#4.1 Dependency / Vulnerability Audit`](../../../../cybersec-startup/SERVICES_CATALOG.md)
+Canonical source: `cybersec-startup/SERVICES_CATALOG.md` (repo root)
 
 ## Concept
 

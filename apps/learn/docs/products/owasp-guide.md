@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`PRODUCTS_CATALOG.md#owasp-guide`](../../../../cybersec-startup/PRODUCTS_CATALOG.md)
+Canonical source: `cybersec-startup/PRODUCTS_CATALOG.md` (repo root)
 
 ## Concept
 

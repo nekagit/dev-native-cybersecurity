@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`BUSINESS_PLAN.md#business-model`](../../../../cybersec-startup/BUSINESS_PLAN.md)
+Canonical source: `cybersec-startup/BUSINESS_PLAN.md` (repo root)
 
 ## Concept
 

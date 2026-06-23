@@ -43,7 +43,7 @@ const config: Config = {
           label: 'Course',
         },
         {
-          href: 'http://localhost:3001',
+          href: 'http://localhost:3003',
           label: 'SecureScan App',
           position: 'right',
         },

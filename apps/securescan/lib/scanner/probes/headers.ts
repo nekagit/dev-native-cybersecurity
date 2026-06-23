@@ -1,4 +1,4 @@
-import type { ProbeFinding, ScanProbe } from "./types";
+import type { ProbeFinding, ScanProbe } from "../types";
 
 const REQUIRED_HEADERS = [
   "x-content-type-options",

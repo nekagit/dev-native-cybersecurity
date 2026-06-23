@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`CERTIFICATIONS.md`](../../../../cybersec-startup/CERTIFICATIONS.md)
+Canonical source: `cybersec-startup/CERTIFICATIONS.md` (repo root)
 
 ## Concept
 

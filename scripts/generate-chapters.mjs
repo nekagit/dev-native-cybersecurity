@@ -44,7 +44,7 @@ ${objectives.map((o) => `- ${o}`).join("\n")}
 
 ## Source reference
 
-Canonical: [\`${source}\`](../../../../cybersec-startup/${source.split("#")[0]})
+Canonical source: \`cybersec-startup/${source.split("#")[0]}\` (repo root)
 
 ## Concept
 

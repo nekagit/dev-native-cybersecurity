@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`STEP_BY_STEP_GUIDE.md#5-6`](../../../../cybersec-startup/STEP_BY_STEP_GUIDE.md)
+Canonical source: `cybersec-startup/STEP_BY_STEP_GUIDE.md` (repo root)
 
 ## Concept
 

@@ -14,7 +14,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`TOOLS_AND_STACK.md#owasp-dependency-check`](../../../../cybersec-startup/TOOLS_AND_STACK.md)
+Canonical source: `cybersec-startup/TOOLS_AND_STACK.md` (repo root)
 
 ## Concept
 

@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`LEARNING_ROADMAP.md#week-1`](../../../../cybersec-startup/LEARNING_ROADMAP.md)
+Canonical source: `cybersec-startup/LEARNING_ROADMAP.md` (repo root)
 
 ## Concept
 

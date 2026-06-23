@@ -13,7 +13,7 @@ completed: false
 
 ## Source reference
 
-Canonical: [`GTM_STRATEGY.md#Days 4–7`](../../../../cybersec-startup/GTM_STRATEGY.md)
+Canonical source: `cybersec-startup/GTM_STRATEGY.md` (repo root)
 
 ## Concept
 
