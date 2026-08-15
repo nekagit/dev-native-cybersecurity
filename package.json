@@ -11,7 +11,12 @@
     "securescan:build": "npm run build -w @cybersec/securescan",
     "securescan:test": "npm run test -w @cybersec/securescan",
     "securescan:test:e2e": "npm run test:e2e -w @cybersec/securescan",
-    "generate:chapters": "node scripts/generate-chapters.mjs"
+    "verify": "npm run securescan:test && npm run securescan:test:e2e && npm run securescan:build && npm run learn:build",
+    "generate:chapters": "node scripts/generate-chapters.mjs",
+    "generate:mock-customers": "node scripts/split-mock-customers.mjs",
+    "practice:audit": "bash security-portfolio/scripts/dependency-audit.sh",
+    "practice:headers": "bash security-portfolio/scripts/security-headers-check.sh",
+    "practice:mock": "bash security-portfolio/scripts/run-mock-practice.sh"
   },
   "engines": {
     "node": ">=20"

@@ -19,7 +19,7 @@ Canonical source: `cybersec-startup/Nenad.md` (repo root)
 
  Roadmap (12 Weeks)
 
-Aligned with [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md). Nenad-specific emphasis on web/API security tooling.
+Aligned with `cybersec-startup/LEARNING_ROADMAP.md`. Nenad-specific emphasis on web/API security tooling.
 
 | Week | Milestone | Deliverable You Own |
 |------|-----------|---------------------|
@@ -45,7 +45,7 @@ Aligned with [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md). Nenad-specific emphasis
 | **Google Cybersecurity Certificate** | Weeks 9–12 | ~€160 (Coursera subscription) | Upwork badge, LinkedIn credibility, +€10/hr rate bump |
 | **CompTIA Network+** | Months 4–5 (post-week 12) | ~€358 exam + free study materials | Infrastructure conversations, enterprise-adjacent clients |
 
-Full study plans: [CERTIFICATIONS.md](CERTIFICATIONS.md)
+Full study plans: `cybersec-startup/CERTIFICATIONS.md`
 
 ---
 
@@ -60,13 +60,13 @@ Targets assume 45% revenue share on combined engagements (adjusted per project l
 | Primary income contributor | €2,250/month | Month 6 | Retainers + larger web app assessments |
 | Year 1 steady state | €3,600–€5,400/month | Month 12 | Mixed services, products, agency partnerships |
 
-**Combined team targets:** See [BUSINESS_PLAN.md](BUSINESS_PLAN.md) and [PROJECT.md](../PROJECT.md).
+**Combined team targets:** See `cybersec-startup/BUSINESS_PLAN.md` and root `PROJECT.md`.
 
 ---
 
 ## Weekly Personal Checklist
 
-- [ ] Complete assigned labs from [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md)
+- [ ] Complete assigned labs from `cybersec-startup/LEARNING_ROADMAP.md`
 - [ ] Review or test at least one client/staging application
 - [ ] Send 5 outreach messages (LinkedIn or email)
 - [ ] Update security portfolio repo with one artifact (report snippet, checklist, lab write-up)
@@ -76,11 +76,11 @@ Targets assume 45% revenue share on combined engagements (adjusted per project l
 
 ## Related Documents
 
-- [Ugur.md](Ugur.md) — Co-founder's profile and focus areas
-- [SERVICES_CATALOG.md](SERVICES_CATALOG.md) — Services Nenad leads
-- [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md) — Shared 12-week plan
-- [CERTIFICATIONS.md](CERTIFICATIONS.md) — Cert study details
-- [STEP_BY_STEP_GUIDE.md](STEP_BY_STEP_GUIDE.md) — Daily execution guide
+- [Ugur skills](./ugur-skills) — Co-founder's profile and focus areas
+- `cybersec-startup/SERVICES_CATALOG.md` — Services Nenad leads
+- `cybersec-startup/LEARNING_ROADMAP.md` — Shared 12-week plan
+- `cybersec-startup/CERTIFICATIONS.md` — Cert study details
+- `cybersec-startup/STEP_BY_STEP_GUIDE.md` — Daily execution guide
 
 
 ## Try it yourself

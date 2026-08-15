@@ -19,7 +19,7 @@ Canonical source: `cybersec-startup/Ugur.md` (repo root)
 
  Roadmap (12 Weeks)
 
-Aligned with [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md). Ugur-specific emphasis on tooling, pipelines, and infrastructure security.
+Aligned with `cybersec-startup/LEARNING_ROADMAP.md`. Ugur-specific emphasis on tooling, pipelines, and infrastructure security.
 
 | Week | Milestone | Deliverable You Own |
 |------|-----------|---------------------|
@@ -45,7 +45,7 @@ Aligned with [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md). Ugur-specific emphasis 
 | **Google Cybersecurity Certificate** | Weeks 9–12 | ~€160 (Coursera subscription) | Upwork badge, LinkedIn credibility, +€10/hr rate bump |
 | **CompTIA Network+** | Months 4–5 (post-week 12) | ~€358 exam + free study materials | Network-layer conversations, infrastructure audits, enterprise clients |
 
-Full study plans: [CERTIFICATIONS.md](CERTIFICATIONS.md)
+Full study plans: `cybersec-startup/CERTIFICATIONS.md`
 
 ---
 
@@ -60,13 +60,13 @@ Targets assume 55% revenue share on combined engagements (adjusted per project l
 | Primary income contributor | €2,750/month | Month 6 | DevSecOps retainers + product catalog |
 | Year 1 steady state | €4,400–€6,600/month | Month 12 | Mixed services, products, pipeline contracts |
 
-**Combined team targets:** See [BUSINESS_PLAN.md](BUSINESS_PLAN.md) and [PROJECT.md](../PROJECT.md).
+**Combined team targets:** See `cybersec-startup/BUSINESS_PLAN.md` and root `PROJECT.md`.
 
 ---
 
 ## Weekly Personal Checklist
 
-- [ ] Complete assigned labs from [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md)
+- [ ] Complete assigned labs from `cybersec-startup/LEARNING_ROADMAP.md`
 - [ ] Run security scans on at least one repo (dependency, container, or pipeline)
 - [ ] Send 5 outreach messages (LinkedIn or email)
 - [ ] Build or improve one digital product artifact
@@ -76,12 +76,12 @@ Targets assume 55% revenue share on combined engagements (adjusted per project l
 
 ## Related Documents
 
-- [Nenad.md](Nenad.md) — Co-founder's profile and focus areas
-- [SERVICES_CATALOG.md](SERVICES_CATALOG.md) — Services Ugur leads
-- [PRODUCTS_CATALOG.md](PRODUCTS_CATALOG.md) — Digital products Ugur builds
-- [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md) — Shared 12-week plan
-- [TOOLS_AND_STACK.md](TOOLS_AND_STACK.md) — Tool install reference
-- [STEP_BY_STEP_GUIDE.md](STEP_BY_STEP_GUIDE.md) — Daily execution guide
+- [Nenad skills](./nenad-skills) — Co-founder's profile and focus areas
+- `cybersec-startup/SERVICES_CATALOG.md` — Services Ugur leads
+- `cybersec-startup/PRODUCTS_CATALOG.md` — Digital products Ugur builds
+- `cybersec-startup/LEARNING_ROADMAP.md` — Shared 12-week plan
+- `cybersec-startup/TOOLS_AND_STACK.md` — Tool install reference
+- `cybersec-startup/STEP_BY_STEP_GUIDE.md` — Daily execution guide
 
 
 ## Try it yourself
@@ -97,5 +97,5 @@ Income milestones in Notion.
 
 ---
 
-**Next:** [SecureScan Overview](../securescan/00-overview)
+**Next:** [SecureScan Overview](/docs/securescan/00-overview)
 

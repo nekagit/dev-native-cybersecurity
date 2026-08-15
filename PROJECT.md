@@ -37,6 +37,10 @@ A two-person, developer-native cybersecurity consultancy based in Dortmund, Germ
 | [PRODUCTS_CATALOG.md](cybersec-startup/PRODUCTS_CATALOG.md) | Passive income digital products | P2 | 15 min |
 | [TOOLS_AND_STACK.md](cybersec-startup/TOOLS_AND_STACK.md) | Tool install reference | P2 | 15 min |
 | [CERTIFICATIONS.md](cybersec-startup/CERTIFICATIONS.md) | Google Cybersecurity + Network+ study plans | P2 | 15 min |
+| [CUSTOMER_ACQUISITION_AND_SALES_CATALOG.md](.cursor/sales/CUSTOMER_ACQUISITION_AND_SALES_CATALOG.md) | Find customers, quotes, sources | P0 | 25 min |
+| [MOCK_CUSTOMERS.md](.cursor/sales/MOCK_CUSTOMERS.md) | 19 practice clients with commands | P0 | 40 min |
+| [mock-customers/](.cursor/sales/mock-customers/) | Individual mock client files (generated) | P0 | — |
+| [security-portfolio/](security-portfolio/) | Runnable scripts, sample reports, proposals | P0 | 10 min |
 
 ## Recommended Reading Order
 
@@ -59,8 +63,9 @@ A two-person, developer-native cybersecurity consultancy based in Dortmund, Germ
 
 | App | Path | Purpose |
 |-----|------|---------|
-| **Learn** (Docusaurus) | [apps/learn/](apps/learn/) | Step-by-step course (~95 chapters) — **start here** |
+| **Learn** (Docusaurus) | [apps/learn/](apps/learn/) | Step-by-step course (**134 chapters** A–J + sales) — **start here** |
 | **SecureScan** (Next.js) | [apps/securescan/](apps/securescan/) | Security SaaS MVP (build alongside course) |
+| **Security portfolio** | [security-portfolio/](security-portfolio/) | Practice scripts + sample deliverables for sales |
 | **Startup docs** (canonical) | [cybersec-startup/](cybersec-startup/) | Business playbooks (source of truth) |
 
 ### Commands
@@ -70,6 +75,10 @@ npm install              # Install all workspaces
 npm run learn            # Start Docusaurus at http://localhost:3000
 npm run securescan       # Start Next.js at http://localhost:3003
 npm run securescan:test  # Run Vitest
+npm run practice:mock -- MOCK-4.1   # Dependency audit practice
+npm run practice:mock -- MOCK-1.1 https://example.com  # Headers check
+npm run generate:mock-customers     # Regenerate mock files from MOCK_CUSTOMERS.md
+npm run db:seed -w @cybersec/securescan  # Demo + Practice Clients orgs
 ```
 
 ### Learning Workflow
@@ -78,7 +87,23 @@ npm run securescan:test  # Run Vitest
 2. Read → Practice → Build in SecureScan → Verify (TDD)
 3. Canonical business data stays in `cybersec-startup/`; course enriches it with exercises
 
+### Plan compliance (SecureScan Learning Platform)
+
+| Plan item | Status | Location |
+|-----------|--------|----------|
+| npm workspaces monorepo | Done | Root `package.json` |
+| Docusaurus 3 course | Done | `apps/learn/` — sections A–K |
+| ~95+ chapters (A–I + J) | Done | 134 core + sales chapters |
+| SecureScan Next.js MVP | Done | `apps/securescan/` port 3003 |
+| NextAuth v5 + Prisma/SQLite | Done | `lib/auth.ts`, `prisma/schema.prisma` |
+| TDD (Vitest + Playwright) | Done | `npm run verify` |
+| Cursor rules (4 files) | Done | `.cursor/rules/securescan-*.mdc` |
+| Internal docs | Done | `apps/securescan/docs/` |
+| ADR 002 | Done | `.cursor/adr/002-securescan-learning-platform.md` |
+
 ## Architecture Decisions
 
 - [ADR 001](.cursor/adr/001-cybersec-startup-workspace.md) — Startup doc workspace
 - [ADR 002](.cursor/adr/002-securescan-learning-platform.md) — Learning platform + SecureScan
+- [ADR 003](.cursor/adr/003-sales-playbook-mock-customers.md) — Sales playbook + mock customers
+- [ADR 005](.cursor/adr/005-securescan-docs-browser.md) — SecureScan in-app docs browser (markdown sidebar)

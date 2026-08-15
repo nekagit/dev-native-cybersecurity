@@ -1,8 +1,9 @@
+import Link from "next/link";
 import { DashboardShell } from "@/components/layouts/dashboard-shell";
+import { PageHeader } from "@/components/blocks/page-header";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getProjects, getScans } from "@/actions/scan";
 import { getBillingInfo } from "@/actions/report";
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export default async function DashboardPage() {
@@ -20,27 +21,36 @@ export default async function DashboardPage() {
 
   return (
     <DashboardShell>
-      <h1 className="text-2xl font-bold">Dashboard</h1>
-      <p className="mt-1 text-zinc-600">Security overview for your organization</p>
+      <PageHeader
+        badge="Dashboard"
+        dotClass="bg-violet-500"
+        title="Security overview"
+        description="Monitor scans, findings, and credits for your organization."
+      >
+        <Button asChild>
+          <Link href="/dashboard/leads">Find freelance leads</Link>
+        </Button>
+      </PageHeader>
 
-      <div className="mt-8 grid gap-4 md:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-3">
         <Card>
-          <CardHeader><CardTitle>Projects</CardTitle></CardHeader>
+          <CardHeader><CardTitle className="text-sm font-medium text-zinc-500">Projects</CardTitle></CardHeader>
           <CardContent className="text-3xl font-bold">{projectCount}</CardContent>
         </Card>
         <Card>
-          <CardHeader><CardTitle>Scans</CardTitle></CardHeader>
+          <CardHeader><CardTitle className="text-sm font-medium text-zinc-500">Scans</CardTitle></CardHeader>
           <CardContent className="text-3xl font-bold">{scanCount}</CardContent>
         </Card>
         <Card>
-          <CardHeader><CardTitle>Credits left</CardTitle></CardHeader>
+          <CardHeader><CardTitle className="text-sm font-medium text-zinc-500">Credits left</CardTitle></CardHeader>
           <CardContent className="text-3xl font-bold">{credits}</CardContent>
         </Card>
       </div>
 
-      <div className="mt-8 flex gap-3">
-        <Button asChild><Link href="/dashboard/projects">Manage projects</Link></Button>
-        <Button variant="outline" asChild><Link href="/dashboard/scans">View scans</Link></Button>
+      <div className="mt-8 flex flex-wrap gap-3">
+        <Button asChild><Link href="/dashboard/analytics">Analytics</Link></Button>
+        <Button variant="outline" asChild><Link href="/dashboard/practice">Practice clients</Link></Button>
+        <Button variant="outline" asChild><Link href="/dashboard/resources/quickstart">Quick start</Link></Button>
       </div>
     </DashboardShell>
   );
